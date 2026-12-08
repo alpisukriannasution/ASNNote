@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/asn_space_l"
+    android:paddingTop="@dimen/asn_space_s"
+    android:paddingEnd="@dimen/asn_space_l"
+    android:paddingBottom="@dimen/asn_space_s"
+    android:textAppearance="?attr/textAppearanceSubtitle2"
+    android:textColor="@color/asn_text_secondary" />

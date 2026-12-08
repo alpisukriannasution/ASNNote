@@ -1,0 +1,98 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'com.google.devtools.ksp'
+}
+
+android {
+    compileSdk = 36
+    namespace 'com.asnproject.asnnote'
+
+    defaultConfig {
+        applicationId 'com.asnproject.asnnote'
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName "1.2"
+        resourceConfigurations += ['id', 'en']
+        vectorDrawables.generatedDensities = []
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all {
+            outputFileName = "ASN-Note-v${variant.versionName}-${variant.buildType.name}.apk"
+        }
+    }
+
+    signingConfigs {
+        release {
+            // Diisi dari keystore.properties (lihat README).
+            def props = new Properties()
+            def f = rootProject.file('keystore.properties')
+            if (f.exists()) {
+                f.withInputStream { props.load(it) }
+                storeFile file(props['storeFile'])
+                storePassword props['storePassword']
+                keyAlias props['keyAlias']
+                keyPassword props['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            // Tanpa keystore.properties, APK release memakai kunci debug (hanya untuk pengujian).
+            signingConfig rootProject.file('keystore.properties').exists() ?
+                    signingConfigs.release : signingConfigs.debug
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    packaging.resources {
+        excludes += ["DebugProbesKt.bin", "META-INF/**.version", "kotlin/**.kotlin_builtins", "kotlin-tooling-metadata.json"]
+    }
+}
+
+dependencies {
+    final def navVersion = "2.3.5"
+    final def roomVersion = "2.7.0"
+    // Versi lifecycle dijaga di 2.5.x: kode memakai Transformations.map dan override getValue()
+    // pada MutableLiveData yang tidak kompatibel dengan lifecycle 2.6+ (LiveData versi Kotlin).
+    final def lifecycleVersion = "2.5.1"
+
+    // Room
+    ksp "androidx.room:room-compiler:$roomVersion"
+    implementation "androidx.room:room-ktx:$roomVersion"
+    implementation "androidx.room:room-runtime:$roomVersion"
+
+    // Navigation
+    implementation "androidx.navigation:navigation-ui-ktx:$navVersion"
+    implementation "androidx.navigation:navigation-fragment-ktx:$navVersion"
+
+    // AndroidX inti. Dideklarasikan eksplisit supaya tidak bergantung pada versi lama yang
+    // terbawa secara transitif (versi lama tidak punya androidx.activity.result.*).
+    implementation "androidx.activity:activity-ktx:1.6.1"
+    implementation "androidx.fragment:fragment-ktx:1.5.7"
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:$lifecycleVersion"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion"
+    implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion"
+
+    // UI
+    implementation "com.google.android.material:material:1.4.0"
+}

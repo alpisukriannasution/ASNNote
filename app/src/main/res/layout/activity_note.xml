@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:fitsSystemWindows="true">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationIcon="?attr/homeAsUpIndicator" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/ScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/Toolbar"
+        android:fillViewport="true"
+        android:theme="@style/Colorless"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/asn_space_xl">
+
+            <EditText
+                android:id="@+id/EnterTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="@string/title"
+                android:imeOptions="actionNext"
+                android:inputType="textMultiLine|textCapSentences"
+                android:paddingStart="@dimen/asn_margin_screen"
+                android:paddingTop="@dimen/asn_space_l"
+                android:paddingEnd="@dimen/asn_margin_screen"
+                android:textAppearance="?attr/textAppearanceHeadline6"
+                android:textSize="24sp" />
+
+            <TextView
+                android:id="@+id/DateCreated"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/asn_margin_screen"
+                android:paddingTop="@dimen/asn_space_s"
+                android:paddingEnd="@dimen/asn_margin_screen"
+                android:paddingBottom="@dimen/asn_space_l"
+                android:text="@string/date"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginStart="@dimen/asn_margin_screen"
+                android:layout_marginEnd="@dimen/asn_margin_screen"
+                android:background="?android:attr/listDivider" />
+
+            <com.asnproject.asnnote.view.OverflowEditText
+                android:id="@+id/EnterBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="@string/note"
+                android:inputType="textMultiLine|textCapSentences"
+                android:lineSpacingMultiplier="1.1"
+                android:paddingStart="@dimen/asn_margin_screen"
+                android:paddingTop="@dimen/asn_space_l"
+                android:paddingEnd="@dimen/asn_margin_screen"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textSize="18sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/RecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/asn_bg_base"
+                android:clipToPadding="false"
+                android:overScrollMode="never"
+                android:paddingTop="@dimen/asn_space_xs"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+            <TextView
+                android:id="@+id/AddItem"
+                style="@style/TextView.Clickable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawablePadding="@dimen/asn_space_m"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/asn_list_item_min"
+                android:paddingStart="@dimen/asn_margin_screen"
+                android:paddingTop="@dimen/asn_space_m"
+                android:paddingEnd="@dimen/asn_margin_screen"
+                android:paddingBottom="@dimen/asn_space_m"
+                android:text="@string/add_item"
+                android:textAppearance="?attr/textAppearanceSubtitle2"
+                android:textColor="@color/asn_text_primary"
+                app:drawableStartCompat="@drawable/add"
+                app:drawableTint="@color/asn_text_primary" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

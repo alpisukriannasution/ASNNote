@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@+id/Notes">
+
+    <fragment
+        android:id="@+id/Notes"
+        android:name="com.asnproject.asnnote.fragments.Notes"
+        android:label="@string/notes">
+
+        <action
+            android:id="@+id/NotesToSearch"
+            app:destination="@id/Search"
+            app:enterAnim="@anim/asn_enter_from_right"
+            app:exitAnim="@anim/asn_exit_to_left"
+            app:popEnterAnim="@anim/asn_enter_from_left"
+            app:popExitAnim="@anim/asn_exit_to_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/Search"
+        android:name="com.asnproject.asnnote.fragments.Search" />
+
+</navigation>

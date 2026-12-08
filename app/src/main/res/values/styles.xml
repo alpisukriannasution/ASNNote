@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Base.AppTheme" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/asn_accent</item>
+        <item name="colorPrimaryVariant">@color/asn_accent_pressed</item>
+        <item name="colorOnPrimary">@color/asn_text_on_accent</item>
+        <item name="colorSecondary">@color/asn_accent</item>
+        <item name="colorSecondaryVariant">@color/asn_accent_pressed</item>
+        <item name="colorOnSecondary">@color/asn_text_on_accent</item>
+        <item name="colorSurface">@color/asn_surface_1</item>
+        <item name="colorOnSurface">@color/asn_text_primary</item>
+        <item name="colorOnBackground">@color/asn_text_primary</item>
+        <item name="colorError">@color/asn_error</item>
+        <item name="colorOnError">@color/asn_text_on_accent</item>
+        <item name="android:colorBackground">@color/asn_bg_base</item>
+        <item name="android:windowBackground">@color/asn_bg_base</item>
+        <item name="android:textColorPrimary">@color/asn_text_primary</item>
+        <item name="android:textColorSecondary">@color/asn_text_secondary</item>
+        <item name="android:textColorHint">@color/asn_text_tertiary</item>
+        <item name="android:textColorHighlight">@color/asn_selection_highlight</item>
+        <item name="android:textColorLink">@color/asn_link</item>
+        <item name="android:listDivider">@drawable/asn_divider</item>
+        <item name="android:statusBarColor">@color/asn_bg_base</item>
+        <item name="android:navigationBarColor">@color/asn_bg_base</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="fontFamily">@font/manrope</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="android:windowAnimationStyle">@style/ASN.WindowAnimation</item>
+        <item name="colorControlNormal">@color/asn_text_secondary</item>
+        <item name="colorControlActivated">@color/asn_accent</item>
+        <item name="colorControlHighlight">@android:color/transparent</item>
+        <item name="selectableItemBackground">@drawable/asn_touch_state</item>
+        <item name="android:selectableItemBackground">@drawable/asn_touch_state</item>
+        <item name="selectableItemBackgroundBorderless">@android:color/transparent</item>
+        <item name="android:selectableItemBackgroundBorderless">@android:color/transparent</item>
+        <item name="actionBarItemBackground">@android:color/transparent</item>
+        <item name="controlBackground">@android:color/transparent</item>
+        <item name="listChoiceBackgroundIndicator">@drawable/asn_touch_state</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/asn_touch_state</item>
+        <item name="android:textCursorDrawable">@drawable/asn_cursor</item>
+        <item name="actionButtonStyle">@style/ActionButton</item>
+        <item name="toolbarNavigationButtonStyle">@style/ToolbarNavigationButton</item>
+        <item name="textAppearanceHeadline5">@style/TextAppearance.ASN.HeadlineM</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.ASN.TitleL</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.ASN.TitleM</item>
+        <item name="textAppearanceSubtitle2">@style/TextAppearance.ASN.LabelL</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.ASN.BodyL</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.ASN.BodyM</item>
+        <item name="textAppearanceButton">@style/TextAppearance.ASN.LabelL</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.ASN.Caption</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.ASN.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.ASN.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.ASN.Large</item>
+        <item name="toolbarStyle">@style/Toolbar</item>
+        <item name="materialAlertDialogTheme">@style/AlertDialog</item>
+    </style>
+    <style name="AppTheme" parent="Base.AppTheme" />
+    <style name="ASN.WindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/asn_enter_from_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/asn_exit_to_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/asn_enter_from_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/asn_exit_to_right</item>
+    </style>
+    <style name="TextAppearance.ASN.HeadlineM" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textSize">@dimen/asn_text_headline_m</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="fontFamily">@font/manrope_semibold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+    </style>
+    <style name="TextAppearance.ASN.TitleL" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">@dimen/asn_text_title_l</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="fontFamily">@font/manrope_semibold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+    </style>
+    <style name="TextAppearance.ASN.TitleL.Bold">
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="fontFamily">@font/manrope</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.ASN.TitleM" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">@dimen/asn_text_title_m</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="fontFamily">@font/manrope_semibold</item>
+        <item name="android:letterSpacing">0.006</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+    </style>
+    <style name="TextAppearance.ASN.LabelL" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textSize">@dimen/asn_text_label_l</item>
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="fontFamily">@font/manrope_semibold</item>
+        <item name="android:letterSpacing">0.007</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+        <item name="textAllCaps">false</item>
+    </style>
+    <style name="TextAppearance.ASN.BodyL" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">@dimen/asn_text_body_l</item>
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="fontFamily">@font/manrope_regular</item>
+        <item name="android:letterSpacing">0.009</item>
+        <item name="android:textColor">@color/asn_text_primary</item>
+    </style>
+    <style name="TextAppearance.ASN.BodyM" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textSize">@dimen/asn_text_body_m</item>
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="fontFamily">@font/manrope_regular</item>
+        <item name="android:letterSpacing">0.014</item>
+        <item name="android:textColor">@color/asn_text_secondary</item>
+    </style>
+    <style name="TextAppearance.ASN.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">@dimen/asn_text_caption</item>
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="fontFamily">@font/manrope_regular</item>
+        <item name="android:letterSpacing">0.033</item>
+        <item name="android:textColor">@color/asn_text_tertiary</item>
+    </style>
+    <style name="ShapeAppearance.ASN.Small" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/asn_radius_m</item>
+    </style>
+    <style name="ShapeAppearance.ASN.Medium" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/asn_radius_l</item>
+    </style>
+    <style name="ShapeAppearance.ASN.Large" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/asn_radius_xl</item>
+    </style>
+    <style name="RoundedRectangle" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">@dimen/asn_radius_l</item>
+    </style>
+    <style name="ActionButton" parent="Widget.AppCompat.ActionButton">
+        <item name="android:background">@null</item>
+        <item name="android:stateListAnimator">@animator/asn_press_scale</item>
+    </style>
+    <style name="ToolbarNavigationButton" parent="Widget.AppCompat.Toolbar.Button.Navigation">
+        <item name="android:background">@null</item>
+        <item name="android:stateListAnimator">@animator/asn_press_scale</item>
+    </style>
+    <style name="Toolbar" parent="Widget.MaterialComponents.Toolbar.Surface">
+        <item name="android:background">@color/asn_bg_base</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:minHeight">@dimen/asn_appbar_height</item>
+        <item name="titleTextAppearance">@style/TextAppearance.ASN.TitleL</item>
+    </style>
+    <style name="Preview" parent="Widget.AppCompat.TextView">
+        <item name="android:paddingBottom">@dimen/asn_space_l</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">@color/asn_text_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBody2</item>
+    </style>
+    <style name="Preview.ListItem">
+        <item name="android:paddingBottom">@dimen/asn_space_xs</item>
+        <item name="android:drawablePadding">@dimen/asn_space_s</item>
+    </style>
+    <style name="TextView.Clickable" parent="Widget.AppCompat.TextView">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">@drawable/asn_touch_state</item>
+    </style>
+    <style name="AlertDialog.Title" parent="MaterialAlertDialog.MaterialComponents.Title.Text">
+        <item name="android:textAppearance">@style/TextAppearance.ASN.TitleL</item>
+    </style>
+    <style name="AlertDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorSurface">@color/asn_surface_overlay</item>
+        <item name="colorPrimary">@color/asn_link</item>
+        <item name="android:backgroundDimAmount">0.56</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.ASN.Large</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/AlertDialog.Title</item>
+        <item name="android:windowAnimationStyle">@style/ASN.DialogAnimation</item>
+        <item name="buttonBarPositiveButtonStyle">@style/ASN.Dialog.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/ASN.Dialog.Button</item>
+        <item name="buttonBarNeutralButtonStyle">@style/ASN.Dialog.Button</item>
+    </style>
+    <style name="ASN.Dialog.Button" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/asn_link</item>
+        <item name="android:textAppearance">@style/TextAppearance.ASN.LabelL</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@android:color/transparent</item>
+        <item name="android:stateListAnimator">@animator/asn_press_scale</item>
+    </style>
+    <style name="ASN.DialogAnimation" parent="">
+        <item name="android:windowEnterAnimation">@anim/asn_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/asn_dialog_exit</item>
+    </style>
+    <style name="Colorless" parent="ThemeOverlay.MaterialComponents">
+        <item name="colorSecondary">?attr/colorOnSurface</item>
+    </style>
+</resources>

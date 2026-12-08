@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="asn_space_xs">4dp</dimen>
+    <dimen name="asn_space_s">8dp</dimen>
+    <dimen name="asn_space_m">12dp</dimen>
+    <dimen name="asn_space_l">16dp</dimen>
+    <dimen name="asn_space_xl">24dp</dimen>
+    <dimen name="asn_margin_screen">16dp</dimen>
+    <dimen name="asn_card_gap">12dp</dimen>
+    <dimen name="asn_touch_min">48dp</dimen>
+    <dimen name="asn_appbar_height">64dp</dimen>
+    <dimen name="asn_list_item_min">56dp</dimen>
+    <dimen name="asn_radius_m">16dp</dimen>
+    <dimen name="asn_radius_l">20dp</dimen>
+    <dimen name="asn_radius_xl">28dp</dimen>
+    <dimen name="asn_radius_full">999dp</dimen>
+    <dimen name="asn_text_headline_m">24sp</dimen>
+    <dimen name="asn_text_title_l">20sp</dimen>
+    <dimen name="asn_text_title_m">16sp</dimen>
+    <dimen name="asn_text_body_l">16sp</dimen>
+    <dimen name="asn_text_body_m">14sp</dimen>
+    <dimen name="asn_text_label_l">14sp</dimen>
+    <dimen name="asn_text_caption">12sp</dimen>
+    <dimen name="empty_logo_size">120dp</dimen>
+</resources>
