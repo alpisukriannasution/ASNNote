@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="asn_motion_press">120</integer>
+    <integer name="asn_motion_in">220</integer>
+    <integer name="asn_motion_out">140</integer>
+    <integer name="asn_motion_reveal">520</integer>
+</resources>

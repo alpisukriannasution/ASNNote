@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name" translatable="false">ASN Note</string>
+    <string name="notes">Catatan</string>
+    <string name="search">Cari</string>
+    <string name="delete">Hapus</string>
+    <string name="pin">Semat</string>
+    <string name="unpin">Lepas semat</string>
+    <string name="pinned">Tersemat</string>
+    <string name="others">Lainnya</string>
+    <string name="edit">Ubah</string>
+    <string name="cancel">Batal</string>
+    <string name="open_link">Buka tautan</string>
+    <string name="make_list">Buat daftar</string>
+    <string name="take_note">Buat catatan</string>
+    <string name="export">Ekspor</string>
+    <string name="format_txt" translatable="false">TXT</string>
+    <string name="format_json" translatable="false">JSON</string>
+    <string name="format_html" translatable="false">HTML</string>
+    <string name="delete_note_forever">Hapus catatan ini secara permanen?</string>
+    <string name="delete_selected_notes">Hapus catatan yang dipilih secara permanen?</string>
+    <string name="note">Tulis catatan</string>
+    <string name="item">Item</string>
+    <string name="date">Tanggal</string>
+    <string name="title">Judul</string>
+    <string name="add_item">Tambah item</string>
+    <string name="drag_handle">Geser untuk mengurutkan</string>
+    <string name="bold">Tebal</string>
+    <string name="link">Tautan</string>
+    <string name="italic">Miring</string>
+    <string name="strikethrough">Coret</string>
+    <string name="clear_formatting">Hapus format</string>
+    <string name="monospace">Monospasi</string>
+    <string name="saved_to_device">Tersimpan di perangkat</string>
+    <string name="just_now">Baru saja</string>
+    <string name="empty_note">Catatan kosong</string>
+    <string name="empty_list">Daftar kosong</string>
+    <string name="cant_open_link">Tautan tidak bisa dibuka</string>
+    <string name="cant_find_note">Catatan tidak ditemukan</string>
+    <string name="something_went_wrong">Terjadi kesalahan. Silakan coba lagi.</string>
+</resources>
